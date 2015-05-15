@@ -19,4 +19,5 @@
 ###### h6
 
 
-![Gravatar](./images/gravatar.jpeg)
+![Gravatar](https://github.com/gabrieloshiro/markdown/wiki/images/gravatar.jpeg)
+[[[/images/gravatar.jpeg]]](www.inf.ufrgs.br/~gozardo)
