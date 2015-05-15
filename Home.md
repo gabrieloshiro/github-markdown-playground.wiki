@@ -20,4 +20,6 @@
 
 
 ![Gravatar](https://github.com/gabrieloshiro/markdown/wiki/images/gravatar.jpeg)
-[[[/images/gravatar.jpeg]]](www.inf.ufrgs.br/)
+[[[/images/gravatar.jpeg]]][1]
+
+[1]: http://www.inf.ufrgs.br
