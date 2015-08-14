@@ -32,13 +32,13 @@
 [1]: http://www.inf.ufrgs.br
 ```
 [[[/images/gravatar.jpeg|width=50px]]][1]
-[1]: http://www.inf.ufrgs.br
+[1]: http://www.inf.ufrgs.br/~gozardo
 
 ```
-[[[/images/gravatar.jpeg|width=50px]]](http://www.inf.ufrgs.br)
+[[[/images/gravatar.jpeg|width=50px]]](http://www.inf.ufrgs.br/~gozardo)
 ```
 
-[[[/images/gravatar.jpeg|width=50px]]](http://www.inf.ufrgs.br)
+[[[/images/gravatar.jpeg|width=50px]]](http://www.inf.ufrgs.br/~gozardo)
 
 ```
 | Regular Column | Long Column |
