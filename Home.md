@@ -25,6 +25,14 @@
 ```
 ![Gravatar](https://github.com/gabrieloshiro/markdown/wiki/images/gravatar.jpeg)
 
+## Relative links
+
+```
+[[images/gravatar.jpeg]]
+```
+[[images/gravatar.jpeg]]
+
+Since this image was saved in the folder "wiki/images" we can access it just by adding "./images" to it. However if we were to access the same image from the README file, we would navigate the directory tree first and use `[[../../wiki/images/gravatar.jpeg]]`. 
 
 # Images with links
 ```
