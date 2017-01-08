@@ -48,6 +48,16 @@ Since this image was saved in the folder "wiki/images" we can access it just by 
 
 [[[/images/gravatar.jpeg|width=50px]]](http://www.inf.ufrgs.br/~gozardo)
 
+## Images with size
+
+[[/images/gravatar.jpeg|width=50px]]
+
+```
+[[/images/gravatar.jpeg|width=50px]]
+```
+
+# Tables
+
 ```
 | Regular Column | Long Column |
 | -------------- | ----------- |
