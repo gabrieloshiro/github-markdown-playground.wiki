@@ -35,11 +35,15 @@
 Since this image was saved in the folder "wiki/images" we can access it just by adding "./images" to it. However if we were to access the same image from the README file, we would navigate the directory tree first and use `[[../../wiki/images/gravatar.jpeg]]`. 
 
 # Images with links
+
 ```
 [[[/images/gravatar.jpeg|width=50px]]][1]
+
 [1]: http://www.inf.ufrgs.br
 ```
+
 [[[/images/gravatar.jpeg|width=50px]]][1]
+
 [1]: http://www.inf.ufrgs.br/~gozardo
 
 ```
